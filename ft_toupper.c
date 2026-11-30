@@ -1,0 +1,38 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_toupper.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/23 11:55:01 by wilsyip           #+#    #+#             */
+/*   Updated: 2026/11/24 17:39:11 by wilsyip          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+int	ft_toupper(int c)
+{
+	if (c >= 97 && c <= 122)
+		c -= 32;
+	return ((char)c);
+}
+
+/*
+#include <stdio.h>
+
+int	main(void)
+{
+	char	c1[] = "abc";
+	char	c2[] = "ABC";
+	char	c3[] = "123";
+	char	c4[] = "abcABC";
+
+	printf("%c\n", ft_toupper(c1[0]));
+	printf("%c\n", ft_toupper(c2[0]));
+	printf("%c\n", ft_toupper(c3[0]));
+	printf("%c\n", ft_toupper(c4[0]));
+	return (0);
+}
+*/
