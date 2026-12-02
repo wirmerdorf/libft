@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:12:33 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/24 11:07:42 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/01 16:49:34 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,8 +41,19 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 }
 
 /*
+#include <stdio.h>
+#include <string.h>
+
 int	main(void)
 {
+	char	str_ft[] = "123456789";
+	char	str_man[] = "123456789";
+	int	n = 5;
+	
+	ft_memmove(str_ft + 1, str_ft, n);
+	memmove(str_man + 1, str_man, n);
+	printf("%s\n", str_ft);
+	printf("%s\n", str_man);
 	return (0);
 }
 */

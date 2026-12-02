@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strnstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 18:17:49 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/29 15:52:01 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/02 13:03:03 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,3 +31,21 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (NULL);
 }
+
+/*
+#include <stdio.h>
+
+int	main(void)
+{
+	char	str[] = "POCH OUT! He's a fraud!";
+	char	search[] = "a";
+	size_t	n = 20;
+	char	*result = ft_strnstr(str, search, n);
+
+	if (result == NULL)
+		printf("Ur mum gay.\n");
+	else
+		printf("%s\n", result);
+	return (0);
+}
+*/

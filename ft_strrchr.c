@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strrchr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 16:33:14 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/27 11:16:20 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/01 17:36:23 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,3 +27,24 @@ char	*ft_strrchr(const char *s, int c)
 	}
 	return (NULL);
 }
+
+/*
+#include <stdio.h>
+#include <string.h>
+
+int	main(void)
+{
+	char	str[] = "I'm an elephant";
+	char	*find = ft_strchr(str, 'e');
+
+	printf("%s\n", str);
+	if (find != (void *)0)
+	{
+		printf("%c\n", *find);
+		printf("%s\n", find);
+	}
+	else
+		printf("Your mum gay!\n");
+	return (0);
+}
+*/

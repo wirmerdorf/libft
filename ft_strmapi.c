@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strmapi.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:38:14 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/26 19:06:57 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:14:25 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,3 +31,29 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	result[i] = '\0';
 	return (result);
 }
+
+/*
+#include <stdio.h>
+
+char	alt_caps(unsigned int i, char c)
+{
+	if (i % 2 == 0 && c >= 'a' && c <= 'z')
+		return (c - 32);
+	return (c);
+}
+
+int	main(void)
+{
+	char	str[] = "hello";
+	char	*result;
+
+	result = ft_strmapi(str, alt_caps);
+	if (result != NULL)
+	{
+		printf("%s\n", str);
+		printf("%s\n", result);
+		free(result);
+	}
+	return (0);
+}
+*/

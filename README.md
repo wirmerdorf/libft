@@ -15,54 +15,6 @@ libft serves a a project to recreate the entire libc library adhering strictly t
 | List Modification | `ft_lstadd_front`, `ft_lstadd_back`, `ft_lstdelone`, `ft_lstclear`, `ft_lstiter`, `ft_lstmap` |
 | Iteration & Mapping | `ft_lstiter`, `ft_lstmap` |
 
-# Instructions
-
-## Compilation
-
-To build the library, navigate to the project directory and run these `make` commands:
-
-* `make` (or `make all`): Compiles all core, string, and linked list functions into `libft.a`.
-* `make clean`: Removes the temporary `.o` object files.
-* `make fclean`: Removes the object files and the final `libft.a` archive.
-* `make re`: Completely wipes and rebuilds the library from scratch.
-
-## Usage
-
-To use the library in your project, include the header at the top of your C files:
-
-```c
-#include "libft.h"
-```
-
-Compile your code alongside the library archive:
-
-```c
-cc -Wall -Wextra -Werror main.c libft.a
-```
-
-Finally, execute your newly compiled program:
-
-```c
-./a.out
-```
-
-# Resources
-
-* Linux / POSIX `man` pages
-* 42 Norminette documentation
-* [W3School](https://www.w3schools.com/)
-* [GeeksforGeeks](https://www.geeksforgeeks.org/)
-* [die.net](https://www.die.net/)
-* [Stack Overflow](https://stackoverflow.com/)
-* [Understanding Linked Lists: A Beginner's Guide](https://medium.com/@ogundipe.eniola/understanding-linked-lists-a-beginners-guide-a7ca6aa6ee04)
-* [Makefile Tutorial](https://makefiletutorial.com/)
-* [Make a README](https://www.makeareadme.com/)
-* [Supreme-Tester-Libft](https://github.com/FranFrau/Supreme-Tester-Libft.git) - libft tester used to verify edge cases and compilation
-
-## AI Usage
-
-AI assistance was used as a guided learning companion during development to break down C concepts (pointer arithmetic, memory overlap, dynamic allocation, linked list traversal), troubleshoot compiler and Norminette issues, and structure this documentation. All code was written, tested, and verified manually.
-
 # Library Description
 
 ## Libc Functions
@@ -248,3 +200,51 @@ The function iterates through the list.
 ### ft_lstmap
 
 The function displays a map of linked list(s).
+
+# Instructions
+
+## Compilation
+
+To build the library, navigate to the project directory and run these `make` commands:
+
+* `make` (or `make all`): Compiles all core, string, and linked list functions into `libft.a`.
+* `make clean`: Removes the temporary `.o` object files.
+* `make fclean`: Removes the object files and the final `libft.a` archive.
+* `make re`: Completely wipes and rebuilds the library from scratch.
+
+## Usage
+
+To use the library in your project, include the header at the top of your C files:
+
+```c
+#include "libft.h"
+```
+
+Compile your code alongside the library archive:
+
+```c
+cc -Wall -Wextra -Werror main.c libft.a
+```
+
+Finally, execute your newly compiled program:
+
+```c
+./a.out
+```
+
+# Resources
+
+* Linux / POSIX `man` pages
+* 42 Norminette documentation
+* [W3School](https://www.w3schools.com/)
+* [GeeksforGeeks](https://www.geeksforgeeks.org/)
+* [die.net](https://www.die.net/)
+* [Stack Overflow](https://stackoverflow.com/)
+* [Understanding Linked Lists: A Beginner's Guide](https://medium.com/@ogundipe.eniola/understanding-linked-lists-a-beginners-guide-a7ca6aa6ee04)
+* [Makefile Tutorial](https://makefiletutorial.com/)
+* [Make a README](https://www.makeareadme.com/)
+* [Supreme-Tester-Libft](https://github.com/FranFrau/Supreme-Tester-Libft.git) - libft tester used to verify edge cases and compilation
+
+## AI Usage
+
+AI assistance was used as a guided learning companion during development to break down C concepts (pointer arithmetic, memory overlap, dynamic allocation, linked list traversal), troubleshoot compiler and Norminette issues, and structure this documentation. All code was written, tested, and verified manually.

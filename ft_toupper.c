@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_toupper.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:55:01 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/24 17:39:11 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:20:05 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,9 +30,13 @@ int	main(void)
 	char	c4[] = "abcABC";
 
 	printf("%c\n", ft_toupper(c1[0]));
+	printf("%c\n", toupper(c1[0]));
 	printf("%c\n", ft_toupper(c2[0]));
+	printf("%c\n", toupper(c1[0]));
 	printf("%c\n", ft_toupper(c3[0]));
+	printf("%c\n", toupper(c1[0]));
 	printf("%c\n", ft_toupper(c4[0]));
+	printf("%c\n", toupper(c1[0]));
 	return (0);
 }
 */

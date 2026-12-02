@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:57:39 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/24 17:42:23 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:20:26 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,3 +18,25 @@ int	ft_tolower(int c)
 		c += 32;
 	return ((char)c);
 }
+
+/*
+#include <stdio.h>
+
+int	main(void)
+{
+	char	c1[] = "abc";
+	char	c2[] = "ABC";
+	char	c3[] = "123";
+	char	c4[] = "abcABC";
+
+	printf("%c\n", ft_tolower(c1[0]));
+	printf("%c\n", tolower(c1[0]));
+	printf("%c\n", ft_tolower(c2[0]));
+	printf("%c\n", tolower(c1[0]));
+	printf("%c\n", ft_tolower(c3[0]));
+	printf("%c\n", tolower(c1[0]));
+	printf("%c\n", ft_tolower(c4[0]));
+	printf("%c\n", tolower(c1[0]));
+	return (0);
+}
+*/

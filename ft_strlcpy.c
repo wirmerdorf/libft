@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 21:32:23 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/29 15:55:53 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:05:40 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,3 +28,20 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	}
 	return (ft_strlen(src));
 }
+
+/*
+#include <stdio.h>
+#include <string.h>
+
+int	main(void)
+{
+	char	src[] = "Your mum gay!";
+	char	dest[5];
+	size_t	n = 5;
+
+	printf("%zu\n", ft_strlcpy(dest, src, n));
+	//printf("%u\n", strlcpy(dest, src, n));
+	printf("%s\n", dest);
+	return (0);
+}
+*/

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:43:57 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/29 15:41:19 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/01 15:06:45 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,6 @@ int	ft_atoi(const char *nptr)
 
 /*
 #include <stdio.h>
-#include <stdlib.h>
 
 int	main(void)
 {
@@ -49,18 +48,6 @@ int	main(void)
 
 	printf("%d\n", r1);
 	printf("%d\n", r2);
-	return (0);
-}
-
-int	main(int argc, char **argv)
-{
-	if (argc == 2)
-	{
-		ft_atoi(argv[i++]);
-		ft_putchar_fd('\n', 1);
-	}
-	else
-		ft_putchar_fd('\n', 1);
 	return (0);
 }
 */
