@@ -223,7 +223,7 @@ To use the library in your project, include the header at the top of your C file
 Compile your code alongside the library archive:
 
 ```c
-cc -Wall -Wextra -Werror main.c libft.a
+cc -Wall -Wextra -Werror ft_[fuction].c libft.a
 ```
 
 Finally, execute your newly compiled program:
