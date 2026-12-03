@@ -6,7 +6,7 @@
 /*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:12:33 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/12/01 16:49:34 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/03 12:36:55 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,7 +48,7 @@ int	main(void)
 {
 	char	str_ft[] = "123456789";
 	char	str_man[] = "123456789";
-	int	n = 5;
+	int	n = 4;
 	
 	ft_memmove(str_ft + 1, str_ft, n);
 	memmove(str_man + 1, str_man, n);

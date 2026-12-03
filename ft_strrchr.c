@@ -6,7 +6,7 @@
 /*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 16:33:14 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/12/01 17:36:23 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/03 12:16:23 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ char	*ft_strrchr(const char *s, int c)
 int	main(void)
 {
 	char	str[] = "I'm an elephant";
-	char	*find = ft_strchr(str, 'e');
+	char	*find = ft_strrchr(str, 'a');
 
 	printf("%s\n", str);
 	if (find != (void *)0)

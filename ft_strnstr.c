@@ -6,7 +6,7 @@
 /*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 18:17:49 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/12/02 13:03:03 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/03 16:33:50 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	while (big[i] != '\0' && i < len)
 	{
 		j = 0;
-		while ((i + j) < len && big[i + j] == little[j])
+		while ((i + j) < len && big[i + j] == little[j] && little[j] != '\0')
 			j++;
 		if (little[j] == '\0')
 			return ((char *)big + i);
@@ -37,9 +37,9 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 
 int	main(void)
 {
-	char	str[] = "POCH OUT! He's a fraud!";
-	char	search[] = "a";
-	size_t	n = 20;
+	char	str[] = "POCH OUT, he's a fraud!";
+	char	search[] = "!";
+	size_t	n = 1000;
 	char	*result = ft_strnstr(str, search, n);
 
 	if (result == NULL)

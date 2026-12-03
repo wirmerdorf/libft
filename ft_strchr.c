@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 15:58:37 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/24 16:28:20 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/03 12:15:38 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ char	*ft_strchr(const char *s, int c)
 int	main(void)
 {
 	char	str[] = "I'm an elephant";
-	char	*find = ft_strchr(str, 'e');
+	char	*find = ft_strchr(str, 'a');
 
 	printf("%s\n", str);
 	if (find != (void *)0)

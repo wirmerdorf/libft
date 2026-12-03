@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wilsyip <wilsyip@student.42kl.edu.my>      +#+  +:+       +#+        */
+/*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 22:16:14 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/11/29 13:23:16 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/03 11:47:26 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,21 @@ static int	count_words(char const *s, char c)
 	return (count);
 }
 
-static void	fill_array(char **array, char const *s, char c)
+static int	free_array(char **array, int j)
+{
+	int	i;
+
+	i = 0;
+	while (i < j)
+	{
+		free(array[i]);
+		i++;
+	}
+	free(array);
+	return (0);
+}
+
+static int	fill_array(char **array, char const *s, char c)
 {
 	int	i;
 	int	j;
@@ -49,10 +63,13 @@ static void	fill_array(char **array, char const *s, char c)
 			while (s[i] != c && s[i] != '\0')
 				i++;
 			array[j] = ft_substr(s, start, i - start);
+			if (array[j] == NULL)
+				return (free_array(array, j));
 			j++;
 		}
 	}
 	array[j] = NULL;
+	return (1);
 }
 
 char	**ft_split(char const *s, char c)
@@ -64,8 +81,10 @@ char	**ft_split(char const *s, char c)
 	array = malloc(sizeof(char *) * (words + 1));
 	if (array == NULL)
 		return (NULL);
-	fill_array(array, s, c);
-	return (array);
+	if (fill_array(array, s, c) == 1)
+		return (array);
+	else
+		return (NULL);
 }
 
 /*

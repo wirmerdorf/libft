@@ -115,7 +115,9 @@ The function replicates strdup, which duplicates a string.
 
 ## Additional Functions
 
-A set of custom utility functions that go beyond the standard C library. Unlike standard libc functions that primarily read or search existing data, these tools utilize `malloc` to dynamically allocate brand new memory blocks from scratch. This allows for complex operations like safely extracting substrings, concatenating strings, splitting text into 2D arrays, and handling integer conversions.
+A set of custom utility functions that go beyond the standard C library. Unlike standard libc functions that primarily read or search existing data, these tools utilize `malloc` to dynamically allocate brand new memory blocks from scratch.
+
+This allows for complex operations like safely extracting substrings, concatenating strings, splitting text into 2D arrays, and handling integer conversions.
 
 ### ft_substr
 
@@ -139,11 +141,11 @@ The function coverts a string to an integer using dynamic memory allocation.
 
 ### ft_strmapi
 
-The function returns a string.
+The function returns a new string.
 
 ### ft_striteri
 
-The function iterates a string.
+The function modifies an existing string.
 
 ### ft_putchar_fd
 
@@ -163,7 +165,9 @@ The function displays an integer with a file descriptor.
 
 ## Linked List
 
-Unlike standard arrays where data is stored in contiguous memory, these tools manage dynamic data structures. Using a custom `t_list` structure, each node is allocated independently in memory and uses a `next` pointer to securely link to the following piece of the chain. This toolkit provides all the necessary functions to dynamically create nodes, traverse the chain, map or iterate over data, and safely clear the memory when the list is no longer needed.
+Unlike standard arrays where data is stored in contiguous memory, these tools manage dynamic data structures. Using a custom `t_list` structure, each node is allocated independently in memory and uses a `next` pointer to securely link to the following piece of the chain.
+
+This toolkit provides all the necessary functions to dynamically create nodes, traverse the chain, map or iterate over data, and safely clear the memory when the list is no longer needed.
 
 ### ft_lstnew
 
@@ -247,4 +251,4 @@ Finally, execute your newly compiled program:
 
 ## AI Usage
 
-AI assistance was used as a guided learning companion during development to break down C concepts (pointer arithmetic, memory overlap, dynamic allocation, linked list traversal), troubleshoot compiler and Norminette issues, and structure this documentation. All code was written, tested, and verified manually.
+AI assistance was used as a guided learning companion during development to break down C concepts (pointer arithmetic, memory overlap, dynamic allocation, linked list traversal), and structure this documentation. All code was written, tested, and verified manually.
