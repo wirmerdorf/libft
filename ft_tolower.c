@@ -6,7 +6,7 @@
 /*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:57:39 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/12/01 18:20:26 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:26:46 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,11 +16,12 @@ int	ft_tolower(int c)
 {
 	if (c >= 65 && c <= 90)
 		c += 32;
-	return ((char)c);
+	return (c);
 }
 
 /*
 #include <stdio.h>
+#include <ctype.h>
 
 int	main(void)
 {

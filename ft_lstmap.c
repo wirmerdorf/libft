@@ -6,7 +6,7 @@
 /*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 16:31:59 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/12/01 14:58:58 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:47:26 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,15 +16,19 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*new_list;
 	t_list	*new_node;
+	void	*content;
 
-	new_list = NULL;
-	if (lst == NULL || f == NULL || del == NULL)
+	if (lst == NULL || f == NULL)
 		return (NULL);
+	new_list = NULL;
 	while (lst)
 	{
-		new_node = ft_lstnew(f(lst->content));
-		if (new_node == (void *)0)
+		content = f(lst->content);
+		new_node = ft_lstnew(content);
+		if (new_node == NULL)
 		{
+			if (del && content)
+				del(content);
 			ft_lstclear(&new_list, del);
 			return (NULL);
 		}

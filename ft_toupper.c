@@ -6,7 +6,7 @@
 /*   By: wilsyip <wilsyip@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:55:01 by wilsyip           #+#    #+#             */
-/*   Updated: 2026/12/01 18:20:05 by wilsyip          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:27:57 by wilsyip          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,11 +16,12 @@ int	ft_toupper(int c)
 {
 	if (c >= 97 && c <= 122)
 		c -= 32;
-	return ((char)c);
+	return (c);
 }
 
 /*
 #include <stdio.h>
+#include <ctype.h>
 
 int	main(void)
 {
